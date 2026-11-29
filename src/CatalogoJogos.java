@@ -6,7 +6,7 @@ public class CatalogoJogos {
 
     public static List<Jogo> listarJogos() {
 
-       return List.of( 
+        return List.of( 
             // Acao & Aventura / Clássicos
             new Jogo("God of War", 9.4, "Acao", "Jornada mitologica com combate visceral e narrativa marcante", "Medio", "Media", "Acelerado", "Singleplayer"),
             new Jogo("The Last of Us Part I", 9.3, "Acao", "Sobrevivencia e narrativa cinematografica em mundo pos-apocaliptico", "Medio", "Media", "Moderado", "Singleplayer"),
@@ -52,6 +52,6 @@ public class CatalogoJogos {
             new Jogo("Portal 2", 9.4, "Puzzle", "Desafios com arma de portais e humor acido em laboratorios de testes", "Curto", "Facil", "Moderado", "Ambos"),
             new Jogo("Outer Wilds", 9.0, "Puzzle", "Exploracao planetaria em loop temporal movida a curiosidade", "Medio", "Media", "Lento", "Singleplayer"),
             new Jogo("The Witness", 8.5, "Puzzle", "Ilha misteriosa repleta de paineis de labirintos visuais e ambientais", "Medio", "Dificil", "Lento", "Singleplayer")
-       );
+        );
     }
 }

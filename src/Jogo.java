@@ -25,7 +25,7 @@ não possam ser acessadas diretamente de fora da classe. */
             this.modoJogo = modoJogo;
         }
 /* Aqui temos o construtor, ele roda no momento exato que criamos um objeto com a palavra new.
-Pense nele como a etapa de montagem inicial da ficha do jogo: quando você faz new Jogo(...), o construtor 
+Pense nele como a montagem inicial da ficha do jogo: quando você faz new Jogo(...), o construtor 
 pega os valores que você passou ali e já coloca cada um dentro do seu respectivo atributo (nome, nota, genero, descricao).*/
 
         // Bloco dos métodos.
